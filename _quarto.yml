@@ -1,21 +1,23 @@
 project:
   type: website
+  render:
+    - index.qmd
+    - data.qmd
+    - about.qmd
 
 website:
-  title: "2025 MLB Left-Handed Fastballs"
+  title: "Lefty Heat & Spin | 2025 Statcast"
   navbar:
     left:
       - href: index.qmd
-        text: Home
-      - about.qmd
+        text: "Hook & Opening"
+      - href: data.qmd
+        text: "2025 Data & Spin Rate"
+      - href: about.qmd
+        text: "About"
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: zephyr
     css: styles.css
     toc: true
-
-
-

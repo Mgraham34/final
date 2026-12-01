@@ -1,5 +1,12 @@
 ---
-title: "About"
+title: "About This Project"
+toc: false
 ---
 
-About this site
+::: {.opening-card}
+::: {.opening-label}
+Data & Methodology
+:::
+
+This project analyzes all **107,324** four-seam fastballs, sinkers, and cutters thrown by left-handed Major League Baseball pitchers during the **2025 regular season and postseason**, sourced from pitch-by-pitch **MLB Statcast** tracking data via [Baseball Savant](https://baseballsavant.mlb.com/). Horizontal and induced vertical movement are converted from feet into inches from the catcher's perspective, and pitches resulting in called strikes, swinging strikes, fouls, or balls in play are grouped as **Strikes** against **Balls**.
+:::
