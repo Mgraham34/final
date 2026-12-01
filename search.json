@@ -1,30 +1,58 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Every Left-Handed Fastball in 2025",
-    "section": "",
-    "text": "This site tracks 107,324 fastball-family pitches (4-Seam Fastball, Sinker, and Cutter) thrown by left-handed MLB pitchers during the 2025 season (source: MLB Statcast via Baseball Savant). Pitches put in play are counted as Strikes."
-  },
-  {
-    "objectID": "index.html#movement-velocity-spin-rate-and-outcome",
-    "href": "index.html#movement-velocity-spin-rate-and-outcome",
-    "title": "Every Left-Handed Fastball in 2025",
-    "section": "Movement, Velocity, Spin Rate, and Outcome",
-    "text": "Movement, Velocity, Spin Rate, and Outcome\nEach point below is a single 2025 pitch from a left-handed pitcher (catcher’s perspective: positive horizontal break runs arm-side toward a right-handed batter; negative cuts glove-side). Color shows velocity (mph), point size reflects spin rate (RPM), and panels split Balls vs. Strikes across each fastball type."
-  },
-  {
-    "objectID": "index.html#spin-rate-vs.-velocity-by-ballstrike-outcome",
-    "href": "index.html#spin-rate-vs.-velocity-by-ballstrike-outcome",
-    "title": "Every Left-Handed Fastball in 2025",
-    "section": "Spin Rate vs. Velocity by Ball/Strike Outcome",
-    "text": "Spin Rate vs. Velocity by Ball/Strike Outcome\nTo make spin rate and velocity easy to read directly for every pitch, this second chart plots release velocity (mph) against spin rate (RPM) across all three left-handed fastball types."
-  },
-  {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "About This Project",
     "section": "",
-    "text": "About this site"
+    "text": "Data & Methodology\n\nThis project analyzes all 107,324 four-seam fastballs, sinkers, and cutters thrown by left-handed Major League Baseball pitchers during the 2025 regular season and postseason, sourced from pitch-by-pitch MLB Statcast tracking data via Baseball Savant. Horizontal and induced vertical movement are converted from feet into inches from the catcher’s perspective, and pitches resulting in called strikes, swinging strikes, fouls, or balls in play are grouped as Strikes against Balls."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "The Spin Paradox of Left-Handed Fastballs",
+    "section": "",
+    "text": "One-Sentence Hook\n\n\nIn 2025 Major League Baseball, the slowest fastball thrown by left-handed pitchers—the 88.3 mph cutter—actually spun faster (2,354 RPM) and missed more bats than upper-90s four-seam heat, while the lowest-spin fastball—the 2,178 RPM sinker—led the league in total strikes (68.3%).\n\n\n\n\nOne-Paragraph Opening\n\nEvery modern pitching lab in baseball chases velocity and spin rate, especially from left-handed pitchers whose arm-side run and glove-side cut look deceptive out of the hand. Pulling pitch-by-pitch MLB Statcast tracking data from Baseball Savant, I examined all 107,324 four-seam fastballs, sinkers, and cutters thrown by left-handed pitchers across the entire 2025 regular season and postseason, isolating how spin rate, velocity, and movement shape translate into balls and strikes. When you look at the spin-rate breakdown and movement maps on our data page, the three fastballs split into completely distinct profiles that flip conventional wisdom upside down. Even though four-seam fastballs get all the attention for high-spin heat, lefty cutters quietly topped the spin leaderboard at 2,354 RPM despite coming in nearly five miles per hour slower—and Mason Fluharty’s cutter even averaged an eye-popping 2,762 RPM.\n\n\nExplore All 107,324 Pitches & Spin Rate Finder →"
+  },
+  {
+    "objectID": "data.html",
+    "href": "data.html",
+    "title": "2025 Left-Handed Fastball Data & Spin Rate Explorer",
+    "section": "",
+    "text": "Here is the immediate spin-rate breakdown across all 107,324 left-handed MLB fastballs tracked in 2025:\n\n\n\n#1 Highest Avg Spin\n\n\n2,354 RPM\n\n\nCutter (88.3 mph avg | 10.2% whiffs)\n\n\n\n\n#2 Four-Seam Spin\n\n\n2,273 RPM\n\n\n4-Seam Fastball (93.1 mph | +15.9 in ride)\n\n\n\n\n#3 Lowest Spin, Most Strikes\n\n\n2,178 RPM\n\n\nSinker (93.2 mph | 68.3% Strikes)\n\n\n\n\nTop Individual Spin Rate\n\n\n2,762 RPM\n\n\nMason Fluharty Cutter (570 pitches)"
+  },
+  {
+    "objectID": "data.html#spin-rate-at-a-glance",
+    "href": "data.html#spin-rate-at-a-glance",
+    "title": "2025 Left-Handed Fastball Data & Spin Rate Explorer",
+    "section": "",
+    "text": "Here is the immediate spin-rate breakdown across all 107,324 left-handed MLB fastballs tracked in 2025:\n\n\n\n#1 Highest Avg Spin\n\n\n2,354 RPM\n\n\nCutter (88.3 mph avg | 10.2% whiffs)\n\n\n\n\n#2 Four-Seam Spin\n\n\n2,273 RPM\n\n\n4-Seam Fastball (93.1 mph | +15.9 in ride)\n\n\n\n\n#3 Lowest Spin, Most Strikes\n\n\n2,178 RPM\n\n\nSinker (93.2 mph | 68.3% Strikes)\n\n\n\n\nTop Individual Spin Rate\n\n\n2,762 RPM\n\n\nMason Fluharty Cutter (570 pitches)"
+  },
+  {
+    "objectID": "data.html#pitcher-spin-rate-finder",
+    "href": "data.html#pitcher-spin-rate-finder",
+    "title": "2025 Left-Handed Fastball Data & Spin Rate Explorer",
+    "section": "Pitcher Spin Rate Finder",
+    "text": "Pitcher Spin Rate Finder\nType any 2025 left-handed pitcher’s name (for example, Crochet, Sale, Skubal, Ragans, or Fluharty) or filter by fastball type to look up their exact average and maximum spin rate:"
+  },
+  {
+    "objectID": "data.html#spin-rate-distribution-tiers",
+    "href": "data.html#spin-rate-distribution-tiers",
+    "title": "2025 Left-Handed Fastball Data & Spin Rate Explorer",
+    "section": "Spin Rate Distribution & Tiers",
+    "text": "Spin Rate Distribution & Tiers\nInstead of hiding spin rate inside tiny dot sizes, this distribution plot compares the full RPM spread and median spin rate of all 107,324 pitches directly across all three fastball types.\n\n\n\n\n\n\n\n\n\n\n\nGrouping every pitch into 200-RPM spin brackets shows what extra spin actually buys a pitcher: higher spin sharply boosts swinging-strike (whiff) rates, especially on four-seam fastballs and cutters above 2,400 RPM."
+  },
+  {
+    "objectID": "data.html#spin-rate-across-the-movement-zone-all-107324-pitches",
+    "href": "data.html#spin-rate-across-the-movement-zone-all-107324-pitches",
+    "title": "2025 Left-Handed Fastball Data & Spin Rate Explorer",
+    "section": "Spin Rate Across the Movement Zone (All 107,324 Pitches)",
+    "text": "Spin Rate Across the Movement Zone (All 107,324 Pitches)\nWhere do high-spin pitches break? Each square in this 2D heatmap summarizes the average Spin Rate (RPM) at that exact horizontal and vertical movement coordinate across all 107,324 pitches, split by Ball vs. Strike. Bright yellow/gold zones reveal pockets spinning above 2,500 RPM."
+  },
+  {
+    "objectID": "data.html#every-individual-pitch-velocity-break-and-outcome",
+    "href": "data.html#every-individual-pitch-velocity-break-and-outcome",
+    "title": "2025 Left-Handed Fastball Data & Spin Rate Explorer",
+    "section": "Every Individual Pitch: Velocity, Break, and Outcome",
+    "text": "Every Individual Pitch: Velocity, Break, and Outcome\nFinally, all 107,324 individual pitches remain plotted below—colored by release velocity (mph) with gold-rimmed bullseyes marking each panel’s exact average movement center."
   }
 ]

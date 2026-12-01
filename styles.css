@@ -1,1 +1,192 @@
-/* css styles */
+/* Fresh Stadium Slate, Gold & Emerald Design */
+:root {
+  --bg-page: #f3f4f6;
+  --surface: #ffffff;
+  --ink-dark: #111827;
+  --ink-muted: #4b5563;
+  --slate-hero: #0f172a;
+  --slate-mid: #1e293b;
+  --accent-gold: #d97706;
+  --accent-amber: #f59e0b;
+  --accent-emerald: #059669;
+  --accent-crimson: #e11d48;
+  --border-clean: #e5e7eb;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--ink-dark);
+  font-size: 1.03rem;
+  line-height: 1.7;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #0f172a 0%, #1e293b 100%) !important;
+  border-bottom: 3px solid var(--accent-amber);
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.navbar-brand, .navbar-nav .nav-link {
+  color: #f8fafc !important;
+  font-weight: 600;
+}
+
+.navbar-nav .nav-link.active {
+  color: var(--accent-amber) !important;
+}
+
+/* Page Titles */
+.quarto-title-block .title {
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--slate-hero);
+}
+
+.quarto-title-block .subtitle {
+  color: var(--ink-muted);
+  font-size: 1.12rem;
+}
+
+/* Hero Banner for Hook & Opening Page */
+.hero-banner {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #f8fafc;
+  border-radius: 16px;
+  padding: 2.2rem 2.4rem;
+  margin: 0.5rem 0 1.8rem 0;
+  border-left: 6px solid var(--accent-amber);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18);
+}
+
+.hero-tag {
+  display: inline-block;
+  background: rgba(245, 158, 11, 0.18);
+  color: #fbbf24;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.9rem;
+}
+
+.hero-hook {
+  font-size: 1.32rem;
+  font-weight: 600;
+  line-height: 1.55;
+  margin: 0;
+  color: #ffffff;
+}
+
+/* Opening Script Card */
+.opening-card {
+  background: var(--surface);
+  border: 1px solid var(--border-clean);
+  border-top: 4px solid var(--accent-emerald);
+  border-radius: 16px;
+  padding: 2rem 2.3rem;
+  margin-bottom: 1.8rem;
+  box-shadow: 0 6px 18px rgba(17, 24, 39, 0.06);
+}
+
+.opening-label {
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--accent-emerald);
+  margin-bottom: 0.75rem;
+}
+
+.opening-card p {
+  font-size: 1.08rem;
+  color: #1f2937;
+  margin-bottom: 0;
+}
+
+/* Spin Rate Callout Strip */
+.spin-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1.4rem 0 2rem 0;
+}
+
+.spin-tile {
+  background: var(--slate-hero);
+  color: #f8fafc;
+  border-radius: 14px;
+  padding: 1.2rem 1.4rem;
+  border-bottom: 4px solid var(--accent-amber);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.12);
+}
+
+.spin-tile.emerald {
+  border-bottom-color: var(--accent-emerald);
+}
+
+.spin-tile.crimson {
+  border-bottom-color: var(--accent-crimson);
+}
+
+.spin-tile-title {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+  font-weight: 700;
+}
+
+.spin-tile-rpm {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #fbbf24;
+  margin: 0.2rem 0;
+}
+
+.spin-tile.emerald .spin-tile-rpm {
+  color: #34d399;
+}
+
+.spin-tile.crimson .spin-tile-rpm {
+  color: #fb7185;
+}
+
+.spin-tile-detail {
+  font-size: 0.86rem;
+  color: #cbd5e1;
+}
+
+/* Panels on Data Page */
+.visual-panel {
+  background: var(--surface);
+  border: 1px solid var(--border-clean);
+  border-radius: 16px;
+  padding: 1.4rem 1.6rem;
+  margin: 1.2rem 0 2.2rem 0;
+  box-shadow: 0 4px 14px rgba(17, 24, 39, 0.05);
+}
+
+.cta-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.btn-gold {
+  background-color: var(--accent-amber);
+  color: #0f172a !important;
+  font-weight: 700;
+  padding: 0.65rem 1.35rem;
+  border-radius: 10px;
+  text-decoration: none;
+  border: none;
+}
+
+.btn-gold:hover {
+  background-color: #fbbf24;
+}
